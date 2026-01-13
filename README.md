@@ -6,5 +6,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0577-employee-bonus](https://github.com/prashantsail08/LeetCode/tree/master/0577-employee-bonus) |
 | [1661-average-time-of-process-per-machine](https://github.com/prashantsail08/LeetCode/tree/master/1661-average-time-of-process-per-machine) |
 <!---LeetCode Topics End-->
