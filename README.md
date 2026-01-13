@@ -9,4 +9,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0577-employee-bonus](https://github.com/prashantsail08/LeetCode/tree/master/0577-employee-bonus) |
 | [1280-students-and-examinations](https://github.com/prashantsail08/LeetCode/tree/master/1280-students-and-examinations) |
 | [1661-average-time-of-process-per-machine](https://github.com/prashantsail08/LeetCode/tree/master/1661-average-time-of-process-per-machine) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prashantsail08/LeetCode/tree/master/0014-longest-common-prefix) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prashantsail08/LeetCode/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/prashantsail08/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
