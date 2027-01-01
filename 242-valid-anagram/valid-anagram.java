@@ -12,7 +12,7 @@ class Solution {
             charCounts[s.charAt(i) - 'a']++;
             charCounts[t.charAt(i) - 'a']--;
         }
-//  if all counts return to zero 
+//  if all counts return to zero they are anagram
         for(int count : charCounts){
             if(count !=0){
                 return false;
